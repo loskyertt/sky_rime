@@ -1,0 +1,7 @@
+patch:
+  # 开启自动造词
+  translator/enable_encoder: true
+  # 开启对已上屏历史的自动造词
+  translator/enable_commit_history: true
+  # 确保开启了用户词典（记忆功能的本体）
+  translator/enable_user_dict: true

@@ -1,0 +1,125 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.0
+  generator: "Weasel::UIStyleSettings"
+  modified_time: "Mon Mar  9 14:40:54 2026"
+  rime_version: 1.13.1
+
+patch:
+  style/color_scheme: gruvbox_dark           # 指定皮肤
+  style/font_face: "Maple Mono NF CN"        # 字体
+  style/font_point: 14                       # 字号
+  style/label_font_point: 12                 # 编号字号
+  style/horizontal: true                     # 强制横排
+  style/inline_preedit: true                 # 开启内嵌编码
+  style/corner_radius: 6                     # 窗口圆角
+  style/hilited_corner_radius: 5             # 高亮圆角
+  style/border_height: 4                     # 上下边距
+  style/border_width: 4                      # 左右边距
+  style/candidate_format: "%c %@ "           # 编号间距
+
+# 皮肤主题，颜色参数均使用(#aabbggrr)
+  preset_color_schemes:
+    catppuccin_latte:
+      name: Catppuccin Latte
+
+      back_color: 0xE8E0DC                         # 候选条背景色 Crust
+      border_color: 0xEFE9E6                       # 边框色 Mantle
+      text_color: 0x775F5C                         # 拼音行文字颜色 Subtext1
+      label_color: 0x856F6C                        # 预选栏编号颜色 Subtext0
+      candidate_text_color: 0x694F4C               # 预选项文字颜色 Text
+      hilited_back_color: 0xef3988                 # 第一候选项背景背景色 Mauve
+      hilited_candidate_text_color: 0xF5F1EF       # 第一候选项文字颜色 Base
+      hilited_candidate_label_color: 0xDAD0CC      # 第一候选项编号颜色 Surface0
+      hilited_text_color: 0xBEB0AC                 # 高亮拼音 (需要开启内嵌编码) Surface2
+      hilited_comment_text_color: 0xDAD0CC         # 注解文字高亮 Surface0
+      comment_text_color: 0xBEB0AC                 # 拼音等提示文字颜色 Surface2
+
+    catppuccin_mocha:
+      name: Catppuccin Mocha
+
+      back_color: 0x1B1111                         # 候选条背景色 Crust
+      border_color: 0x251818                       # 边框色 Mantle
+      text_color: 0xDEC2BA                         # 拼音行文字颜色 Subtext1
+      label_color: 0xC8ADA6                        # 预选栏编号颜色 Subtext0
+      candidate_text_color: 0xF4D6CD               # 预选项文字颜色 Text
+      hilited_back_color: 0xF7A6CB                 # 第一候选项背景背景色 Mauve
+      hilited_candidate_text_color: 0x2E1E1E       # 第一候选项文字颜色 Base
+      hilited_candidate_label_color: 0x443231      # 第一候选项编号颜色 Surface0
+      hilited_text_color: 0x705B58                 # 高亮拼音 (需要开启内嵌编码) Surface2
+      hilited_comment_text_color: 0x443231         # 注解文字高亮 Surface0
+      comment_text_color: 0x705B58                 # 拼音等提示文字颜色 Surface2
+
+
+    catppuccin_frappe:
+      name: Catppuccin Frappe
+
+      back_color: 0x342623                         # 候选条背景色 Crust
+      border_color: 0x3C2C29                       # 边框色 Mantle
+      text_color: 0xE2BFB5                         # 拼音行文字颜色 Subtext1
+      label_color: 0xCEADA5                        # 预选栏编号颜色 Subtext0
+      candidate_text_color: 0xF5D0C6               # 预选项文字颜色 Text
+      hilited_back_color: 0xE69ECA                 # 第一候选项背景背景色 Mauve
+      hilited_candidate_text_color: 0x463430       # 第一候选项文字颜色 Base
+      hilited_candidate_label_color: 0x594541      # 第一候选项编号颜色 Surface0
+      hilited_text_color: 0x806862                 # 高亮拼音 (需要开启内嵌编码) Surface2
+      hilited_comment_text_color: 0x594541         # 注解文字高亮 Surface0
+      comment_text_color: 0x806862                 # 拼音等提示文字颜色 Surface2
+
+    catppuccin_macchiato:
+      name: Catppuccin Macchiato
+
+      back_color: 0x261918                         # 候选条背景色 Crust
+      border_color: 0x30201E                       # 边框色 Mantle
+      text_color: 0xE0C0B8                         # 拼音行文字颜色 Subtext1
+      label_color: 0xCBADA5                        # 预选栏编号颜色 Subtext0
+      candidate_text_color: 0xF5D3CA               # 预选项文字颜色 Text
+      hilited_back_color: 0xF6A0C6                 # 第一候选项背景背景色 Mauve
+      hilited_candidate_text_color: 0x3A2724       # 第一候选项文字颜色 Base
+      hilited_candidate_label_color: 0x4F3A36      # 第一候选项编号颜色 Surface0
+      hilited_text_color: 0x70B558                 # 高亮拼音 (需要开启内嵌编码) Surface2
+      hilited_comment_text_color: 0x4F3A36         # 注解文字高亮 Surface2
+      comment_text_color: 0x70B558                 # 拼音等提示文字颜色 Surface0
+
+    gruvbox_dark:
+      name: "Gruvbox Dark"
+
+      back_color: 0x1d2021                         # 候选条背景色 (Dark0_Hard)
+      border_color: 0x282828                       # 边框色 (Dark0)
+      text_color: 0xbdae93                         # 拼音行文字颜色 (Light4)
+      label_color: 0xa89984                        # 预选栏编号颜色 (Gray)
+      candidate_text_color: 0xebdbb2               # 预选项文字颜色 (Light1)
+      hilited_back_color: 0x2487fe                 # 第一候选项背景背景色 (Orange)
+      hilited_candidate_text_color: 0x282828       # 第一候选项文字颜色 (Dark0)
+      hilited_candidate_label_color: 0x3c3836      # 第一候选项编号颜色 (Dark1)
+      hilited_text_color: 0x8ec07c                 # 高亮拼音 (Aqua)
+      hilited_comment_text_color: 0x3c3836         # 注解文字高亮 (Dark1)
+      comment_text_color: 0x928374                 # 拼音等提示文字颜色 (Gray)
+
+    gruvbox_dark_yellow:
+      name: Gruvbox Dark (Yellow)
+      back_color: 0x282828
+      border_color: 0x3c3836
+      text_color: 0xa89984
+      label_color: 0xbdae93
+      candidate_text_color: 0xebdbb2
+      hilited_back_color: 0x21d7fa                 # 第一候选项背景色 yellow (#fabd2f → 0x21d7fa)  ← 经典 gruvbox 黄
+      hilited_candidate_text_color: 0x282828
+      hilited_candidate_label_color: 0x504945
+      hilited_text_color: 0x665c54
+      hilited_comment_text_color: 0x504945
+      comment_text_color: 0x665c54
+
+    gruvbox_light:
+      name: Gruvbox Light
+      back_color: 0xf9f5d7                         # 候选条背景色 bg hard light (#f9f5d7)
+      border_color: 0xf2e5bc                       # 边框色 bg light (#f2e5bc)
+      text_color: 0x7c6f64                         # 拼音行文字颜色 fg4 light
+      label_color: 0x928374                        # 预选栏编号颜色 fg3 light
+      candidate_text_color: 0x3c3836               # 预选项文字颜色 fg light
+      hilited_back_color: 0x0e5dd6                 # 第一候选项背景色 orange
+      hilited_candidate_text_color: 0xf9f5d7       # 第一候选项文字颜色 bg light
+      hilited_candidate_label_color: 0xd5c4a1      # 第一候选项编号颜色 bg2 light
+      hilited_text_color: 0xbdae93                 # 高亮拼音 bg3 light
+      hilited_comment_text_color: 0xd5c4a1         # 注解文字高亮 bg2 light
+      comment_text_color: 0xbdae93                 # 拼音等提示文字颜色 bg3 light
