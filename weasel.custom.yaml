@@ -81,20 +81,34 @@ patch:
       hilited_comment_text_color: 0x4F3A36         # 注解文字高亮 Surface2
       comment_text_color: 0x70B558                 # 拼音等提示文字颜色 Surface0
 
-    gruvbox_dark:
-      name: "Gruvbox Dark"
+    # gruvbox_dark:
+    #   name: "Gruvbox Dark"
 
-      back_color: 0x1d2021                         # 候选条背景色 (Dark0_Hard)
-      border_color: 0x282828                       # 边框色 (Dark0)
-      text_color: 0xbdae93                         # 拼音行文字颜色 (Light4)
-      label_color: 0xa89984                        # 预选栏编号颜色 (Gray)
-      candidate_text_color: 0xebdbb2               # 预选项文字颜色 (Light1)
-      hilited_back_color: 0x2487fe                 # 第一候选项背景背景色 (Orange)
-      hilited_candidate_text_color: 0x282828       # 第一候选项文字颜色 (Dark0)
-      hilited_candidate_label_color: 0x3c3836      # 第一候选项编号颜色 (Dark1)
-      hilited_text_color: 0x8ec07c                 # 高亮拼音 (Aqua)
-      hilited_comment_text_color: 0x3c3836         # 注解文字高亮 (Dark1)
-      comment_text_color: 0x928374                 # 拼音等提示文字颜色 (Gray)
+    #   back_color: 0x1d2021                         # 候选条背景色 (Dark0_Hard)
+    #   border_color: 0x282828                       # 边框色 (Dark0)
+    #   text_color: 0xbdae93                         # 拼音行文字颜色 (Light4)
+    #   label_color: 0xa89984                        # 预选栏编号颜色 (Gray)
+    #   candidate_text_color: 0xebdbb2               # 预选项文字颜色 (Light1)
+    #   hilited_back_color: 0x2487fe                 # 第一候选项背景背景色 (Orange)
+    #   hilited_candidate_text_color: 0x282828       # 第一候选项文字颜色 (Dark0)
+    #   hilited_candidate_label_color: 0x3c3836      # 第一候选项编号颜色 (Dark1)
+    #   hilited_text_color: 0x8ec07c                 # 高亮拼音 (Aqua)
+    #   hilited_comment_text_color: 0x3c3836         # 注解文字高亮 (Dark1)
+    #   comment_text_color: 0x928374                 # 拼音等提示文字颜色 (Gray)
+
+    gruvbox_dark:
+      name: Gruvbox Dark
+      back_color: 0x282828                         # 候选条背景色 bg0 #282828
+      border_color: 0x454950                       # 边框色 bg2 #504945 → 0x454950
+      text_color: 0x8499a8                         # 拼音行文字颜色 fg4 #a89984 → 0x8499a8
+      label_color: 0x646f7c                        # 预选栏编号颜色 bg4 #7c6f64 → 0x646f7c
+      candidate_text_color: 0xb2dbeb               # 预选项文字颜色 fg #ebdbb2 → 0xb2dbeb
+      hilited_back_color: 0x2fbdfa                 # 第一候选项背景色 yellow bright #fabd2f → 0x2fbdfa
+      hilited_candidate_text_color: 0x282828       # 第一候选项文字颜色 bg0 #282828
+      hilited_candidate_label_color: 0x454950      # 第一候选项编号颜色 bg2 #504945 → 0x454950
+      hilited_text_color: 0x646f7c                 # 高亮拼音 bg4 #7c6f64 → 0x646f7c
+      hilited_comment_text_color: 0x454950         # 注解文字高亮 bg2 #504945 → 0x454950
+      comment_text_color: 0x646f7c                 # 拼音等提示文字颜色 bg4 #7c6f64 → 0x646f7c
 
     gruvbox_dark_yellow:
       name: Gruvbox Dark (Yellow)
